@@ -1,6 +1,17 @@
 {
-  "updated_at": "2026-12-10T14:26:59+00:00",
+  "updated_at": "2026-12-11T15:02:22+00:00",
   "reports": [
+    {
+      "id": "2026-12-10",
+      "source_date": "2026-12-10",
+      "generated_at": "2026-12-11T15:02:22+00:00",
+      "image": "reports/2026-12-10.png",
+      "weeks": 6,
+      "latest_change": 0.0,
+      "net_change": -7.22,
+      "ending_tonnes": 1034.43,
+      "dingtalk_notified_at": "2026-12-11T15:02:24+00:00"
+    },
     {
       "id": "2026-12-09",
       "source_date": "2026-12-09",
